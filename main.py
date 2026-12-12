@@ -5,7 +5,7 @@ from typing import List, Optional
 import uuid
 
 from fastapi import FastAPI, HTTPException
-from openai import BaseModel
+from pydantic import BaseModel
 
 
 #Inicializamos una variable que tendra todas las caracteristicas de una API REST
